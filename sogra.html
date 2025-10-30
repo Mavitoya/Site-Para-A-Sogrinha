@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Feliz Aniversário, Sogrinha! 🎉</title>
+    <link rel="stylesheet" href="sogra.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="bg-decor">
+        <div class="sparkle"></div>
+        <div class="sparkle"></div>
+        <div class="sparkle"></div>
+        <div class="sparkle"></div>
+    </div>
+    <div class="container">
+        <header class="hero">
+            <h1 class="title">Feliz Aniversário, Sogrinha! 💖</h1>
+            <p class="subtitle">Tem uma mensagem especial aqui pra você...</p>
+        </header>
+
+        <main>
+            <div class="play-card">
+                <p>Clique no botão para ver a mensagem:</p>
+                <div class="button-area">
+                    <button id="fleeBtn" class="btn-primary">Clique aqui</button>
+                </div>
+                <small id="hint" class="hint">Dica: ele pode fugir um pouquinho 😅</small>
+            </div>
+        </main>
+
+        <footer>
+            <p>Feito com carinho 💕</p>
+        </footer>
+    </div>
+
+    <!-- Modal da mensagem -->
+    <div id="messageModal" class="modal" aria-hidden="true">
+        <div class="modal-content">
+            <button id="closeModal" class="close">×</button>
+            <h2 class="modal-title">Com muito amor...</h2>
+            <p class="modal-text">
+                Sogrinha querida, só quero te desejar coisas boas! Que a senhora não veja o aniversário como mais um ano de idade, mas sim como mais um ano de experiências, aprendizados e conquistas.
+                A senhora é um verdadeiro exemplo de mãe, de mulher, de força — admiro demais e a considero como uma mãe pra mim. ❤️
+                Peço a Deus que cuide sempre da senhora, que abençoe cada passo e traga muita saúde, amor e felicidade.
+                Só desejo o melhor da vida pra você!
+                Feliz aniversário, e desculpa a demora pra mandar a mensagem obs(essa musica toda vez que escuto lembro da senhora kkkk)😅
+                Obrigada por tudo, love u! 💖
+            </p>
+            <div class="gallery">
+                <div class="gallery-track" id="galleryTrack">
+                    <img src="sogra1.jpg" alt="Foto 1">
+                    <img src="sogra 2.jpg" alt="Foto 2">
+                    <img src="sogra3.jpg" alt="Foto 3">
+                    <img src="sogra4.jpg" alt="Foto 4">
+                </div>
+                <div class="gallery-controls">
+                    <button id="prev" class="ctrl">◀</button>
+                    <button id="next" class="ctrl">▶</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Música de fundo (substitua o src pelo seu arquivo/local) -->
+    <audio id="bgMusic" loop>
+        <source src="Tantinho(M4A_128K).m4a" type="audio/mp4">
+        <source src="Tantinho(M4A_128K).m4a" type="audio/x-m4a">
+    </audio>
+
+    <script src="sogra.js"></script>
+</body>
+</html>
+
+
